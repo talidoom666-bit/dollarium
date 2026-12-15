@@ -1,0 +1,10 @@
+include: package:flutter_lints/flutter.yaml
+analyzer:
+  errors:
+    # Continue using the SDK facade for compatibility with Flutter 3.50 and older projects.
+    deprecated_member_use: ignore
+    curly_braces_in_flow_control_structures: ignore
+  exclude:
+    - build/**
+    - android/**
+    - ios/**
